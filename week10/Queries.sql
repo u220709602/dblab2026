@@ -1,4 +1,4 @@
--- Week 9: Queries (company_db üzerinde)
+-- Week 10: Queries (company_db üzerinde)
 USE company;
 
 # 1) Shows the customer locations.
