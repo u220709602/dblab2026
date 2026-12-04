@@ -1,0 +1,513 @@
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Crime;1;USA;1;2;France;Frank Darabont;1;1;USA;Tim Robbins
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Drama;1;USA;1;2;France;Frank Darabont;1;1;USA;Tim Robbins
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Crime;1;USA;1;2;France;Frank Darabont;2;1;USA;Morgan Freeman
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Drama;1;USA;1;2;France;Frank Darabont;2;1;USA;Morgan Freeman
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Crime;1;USA;1;2;France;Frank Darabont;3;1;USA;Bob Gunton
+1;The Shawshank Redemption;1;9.3;1994;964026;142;0;25000000;English;Drama;1;USA;1;2;France;Frank Darabont;3;1;USA;Bob Gunton
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;4;1;USA;Marlon Brando
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+2;The Godfather;2;9.2;1972;686665;175;3;6000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;6;1;USA;James Caan
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Crime;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;English;Drama;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Crime;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Italian;Drama;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Crime;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Latin;Drama;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Crime;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Drama;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Crime;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Sicilian;Drama;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Crime;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Drama;1;USA;2;1;USA;Francis Ford Coppola;5;1;USA;Al Pacino
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Crime;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Drama;1;USA;2;1;USA;Francis Ford Coppola;7;1;USA;Robert Duvall
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Crime;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+3;The Godfather: Part 2;3;9;1974;443397;200;6;13000000;Spanish;Drama;1;USA;2;1;USA;Francis Ford Coppola;8;1;USA;Diane Keaton
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Crime;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Thriller;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Crime;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Thriller;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Crime;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;English;Thriller;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Crime;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Thriller;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Crime;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Thriller;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Crime;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;French;Thriller;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Crime;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Thriller;1;USA;3;1;USA;Quentin Tarantino;9;1;USA;John Travolta
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Crime;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Thriller;1;USA;3;1;USA;Quentin Tarantino;10;1;USA;Samuel L. Jackson
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Crime;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+4;Pulp Fiction;4;9;1994;749929;154;1;8000000;Spanish;Thriller;1;USA;3;1;USA;Quentin Tarantino;11;3;Germany;Bruce Willis
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Adventure;4;Italy;4;4;Italy;Sergio Leone;12;1;USA;Eli Wallach
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Western;4;Italy;4;4;Italy;Sergio Leone;12;1;USA;Eli Wallach
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Adventure;4;Italy;4;4;Italy;Sergio Leone;13;1;USA;Clint Eastwood
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Western;4;Italy;4;4;Italy;Sergio Leone;13;1;USA;Clint Eastwood
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Adventure;4;Italy;4;4;Italy;Sergio Leone;14;1;USA;Lee Van Cleef
+5;"Il buono, il brutto, il cattivo.";5;9;1966;292458;161;1;1200000;Italian;Western;4;Italy;4;4;Italy;Sergio Leone;14;1;USA;Lee Van Cleef
+6;12 Angry Men;6;9;1957;236958;96;0;350000;English;Drama;1;USA;5;1;USA;Sidney Lumet;15;1;USA;Martin Balsam
+6;12 Angry Men;6;9;1957;236958;96;0;350000;English;Drama;1;USA;5;1;USA;Sidney Lumet;16;1;USA;John Fieldler
+6;12 Angry Men;6;9;1957;236958;96;0;350000;English;Drama;1;USA;5;1;USA;Sidney Lumet;17;1;USA;Lee J. Cobb
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;1;USA;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;1;USA;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;1;USA;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Action;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Crime;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Drama;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;6;UK;6;6;UK;Christopher Nolan;18;6;UK;Christian Bale
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;6;UK;6;6;UK;Christopher Nolan;19;1;USA;Heath Ledger
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Action;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Crime;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Drama;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+7;The Dark Knight;7;9;2008;937710;152;2;185000000;Mandarin;Thriller;6;UK;6;6;UK;Christopher Nolan;20;1;USA;Aaron Eckhart
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Biography;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Drama;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;History;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;War;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Biography;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Drama;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;History;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;War;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Biography;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;Drama;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;History;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;English;War;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Biography;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Drama;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;History;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;War;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Biography;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Drama;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;History;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;War;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Biography;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;Drama;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;History;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;German;War;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Biography;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Drama;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;History;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;War;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Biography;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Drama;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;History;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;War;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Biography;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;Drama;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;History;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Hebrew;War;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Biography;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Drama;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;History;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;War;1;USA;7;1;USA;Steven Spielberg;21;6;UK;Liam Neeson
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Biography;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Drama;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;History;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;War;1;USA;7;1;USA;Steven Spielberg;22;6;UK;Ben Kingsley
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Biography;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;Drama;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;History;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+8;Schindler s List;8;8.9;1993;494277;195;7;25000000;Polish;War;1;USA;7;1;USA;Steven Spielberg;23;6;UK;Ralph Fiennes
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Quenya;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+9;The Lord of the Rings: The Return of the King;9;8.9;2003;688334;201;11;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;1;USA;9;1;USA;David Fincher;27;1;USA;Edward Norton
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;1;USA;9;1;USA;David Fincher;28;1;USA;Brad Pitt
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;1;USA;9;1;USA;David Fincher;29;6;UK;Helena Bonham Carter
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;3;Germany;9;1;USA;David Fincher;27;1;USA;Edward Norton
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;3;Germany;9;1;USA;David Fincher;28;1;USA;Brad Pitt
+10;Fight Club;10;8.9;1999;733668;139;0;63000000;English;Drama;3;Germany;9;1;USA;David Fincher;29;6;UK;Helena Bonham Carter
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Action;1;USA;10;1;USA;Irvin Kershner;30;1;USA;Mark Hamill
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Adventure;1;USA;10;1;USA;Irvin Kershner;30;1;USA;Mark Hamill
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Sci-Fi;1;USA;10;1;USA;Irvin Kershner;30;1;USA;Mark Hamill
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Action;1;USA;10;1;USA;Irvin Kershner;31;1;USA;Harrison Ford
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Adventure;1;USA;10;1;USA;Irvin Kershner;31;1;USA;Harrison Ford
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Sci-Fi;1;USA;10;1;USA;Irvin Kershner;31;1;USA;Harrison Ford
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Action;1;USA;10;1;USA;Irvin Kershner;32;1;USA;Carrie Fisher
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Adventure;1;USA;10;1;USA;Irvin Kershner;32;1;USA;Carrie Fisher
+11;Star Wars: Episode 5   The Empire Strikes;11;8.8;1980;472269;124;1;18000000;English;Sci-Fi;1;USA;10;1;USA;Irvin Kershner;32;1;USA;Carrie Fisher
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;33;1;USA;Elijah Wood
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+12;The Lord of the Rings: The Fellowship of the Ring;12;8.8;2001;713058;178;4;93000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;34;6;UK;Sean Bean
+13;One Flew Over the Cuckoo s Nest;13;8.8;1975;402804;133;5;4400000;English;Drama;1;USA;11;8;Czech Republic;Milos Forman;35;1;USA;Michael Berryman
+13;One Flew Over the Cuckoo s Nest;13;8.8;1975;402804;133;5;4400000;English;Drama;1;USA;11;8;Czech Republic;Milos Forman;36;1;USA;Peter Brocco
+13;One Flew Over the Cuckoo s Nest;13;8.8;1975;402804;133;5;4400000;English;Drama;1;USA;11;8;Czech Republic;Milos Forman;37;1;USA;Louise Fletcher
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;1;USA;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;1;USA;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;1;USA;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Action;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Adventure;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Mystery;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;English;Thriller;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Action;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Adventure;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Mystery;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;French;Thriller;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;6;UK;6;6;UK;Christopher Nolan;38;1;USA;Leonardo DiCaprio
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;6;UK;6;6;UK;Christopher Nolan;39;1;USA;Joseph Gordon-Levitt
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Action;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Adventure;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Mystery;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+14;Inception;14;8.8;2010;752871;148;4;160000000;Japanese;Thriller;6;UK;6;6;UK;Christopher Nolan;40;9;Canada;Ellen Page
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Biography;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Crime;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Drama;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Thriller;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Biography;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Crime;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Drama;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Thriller;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Biography;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Crime;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Drama;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;English;Thriller;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Biography;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Crime;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Drama;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Thriller;1;USA;12;1;USA;Martin Scorsese;41;1;USA;Robert De Niro
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Biography;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Crime;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Drama;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Thriller;1;USA;12;1;USA;Martin Scorsese;42;1;USA;Ray Liotta
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Biography;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Crime;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Drama;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+15;Goodfellas;15;8.8;1990;420360;146;1;25000000;Italian;Thriller;1;USA;12;1;USA;Martin Scorsese;43;1;USA;Joe Pesci
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Action;1;USA;13;1;USA;George Lucas;30;1;USA;Mark Hamill
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Adventure;1;USA;13;1;USA;George Lucas;30;1;USA;Mark Hamill
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Fantasy;1;USA;13;1;USA;George Lucas;30;1;USA;Mark Hamill
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Sci-Fi;1;USA;13;1;USA;George Lucas;30;1;USA;Mark Hamill
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Action;1;USA;13;1;USA;George Lucas;31;1;USA;Harrison Ford
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Adventure;1;USA;13;1;USA;George Lucas;31;1;USA;Harrison Ford
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Fantasy;1;USA;13;1;USA;George Lucas;31;1;USA;Harrison Ford
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Sci-Fi;1;USA;13;1;USA;George Lucas;31;1;USA;Harrison Ford
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Action;1;USA;13;1;USA;George Lucas;32;1;USA;Carrie Fisher
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Adventure;1;USA;13;1;USA;George Lucas;32;1;USA;Carrie Fisher
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Fantasy;1;USA;13;1;USA;George Lucas;32;1;USA;Carrie Fisher
+16;Star Wars;16;8.8;1977;529356;121;6;11000000;English;Sci-Fi;1;USA;13;1;USA;George Lucas;32;1;USA;Carrie Fisher
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Action;10;Japan;14;10;Japan;Akira Kurosawa;44;10;Japan;Toshiro Mifune
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Drama;10;Japan;14;10;Japan;Akira Kurosawa;44;10;Japan;Toshiro Mifune
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Action;10;Japan;14;10;Japan;Akira Kurosawa;45;10;Japan;Takashi Shimura
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Drama;10;Japan;14;10;Japan;Akira Kurosawa;45;10;Japan;Takashi Shimura
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Action;10;Japan;14;10;Japan;Akira Kurosawa;46;10;Japan;Keiko Tsushima
+17;Shichinin no samurai;17;8.8;1954;149094;207;0;2000000;Japanese;Drama;10;Japan;14;10;Japan;Akira Kurosawa;46;10;Japan;Keiko Tsushima
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Drama;1;USA;15;1;USA;Robert Zemeckis;47;1;USA;Tom Hanks
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Romance;1;USA;15;1;USA;Robert Zemeckis;47;1;USA;Tom Hanks
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Drama;1;USA;15;1;USA;Robert Zemeckis;48;1;USA;Sally Field
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Romance;1;USA;15;1;USA;Robert Zemeckis;48;1;USA;Sally Field
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Drama;1;USA;15;1;USA;Robert Zemeckis;49;1;USA;Robin Wright
+18;Forrest Gump;18;8.7;1994;634110;142;6;55000000;English;Romance;1;USA;15;1;USA;Robert Zemeckis;49;1;USA;Robin Wright
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;16;1;USA;Andy Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;16;1;USA;Andy Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;16;1;USA;Andy Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;1;USA;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;1;USA;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;1;USA;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;17;1;USA;Lana Wachowski;50;12;Lebanon;Keanu Reeves
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;17;1;USA;Lana Wachowski;51;1;USA;Laurence Fishburne
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Action;11;Australia;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Adventure;11;Australia;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+19;The Matrix;19;8.7;1999;695310;136;4;63000000;English;Sci-Fi;11;Australia;17;1;USA;Lana Wachowski;52;9;Canada;Carrie-Anne Moss
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;1;USA;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Old English;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;24;6;UK;Orlando Bloom
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;25;6;UK;Ian McKellen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Action;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Adventure;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
+20;The Lord of the Rings: The Two Towers;20;8.7;2002;617954;179;2;94000000;Sindarin;Fantasy;7;New Zealand;8;7;New Zealand;Peter Jackson;26;1;USA;Viggo Mortensen
